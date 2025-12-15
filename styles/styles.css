@@ -65,3 +65,15 @@
   right: 8px;
   cursor: pointer;
 }
+
+.error {
+  color: red;
+}
+
+.registrBtn {
+  padding: 10px;
+  background-color: teal;
+  color: black;
+  border-radius: 12px;
+  margin: 100px;
+}

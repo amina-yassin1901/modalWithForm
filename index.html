@@ -14,38 +14,73 @@
     <button class="registrBtn">Register</button>
     <div class="modal hidden">
       <div class="modalBody">
-        <form class="registerForm">
+        <form class="registerForm" novalidate>
           <span class="material-symbols-outlined"> close </span>
           <h2>Register</h2>
+          <div id="apiError" class="api-error"></div>
           <input
             type="text"
             name="username"
             id="username"
             placeholder="Username"
+            required
           />
-          <input type="text" name="email" id="email" placeholder="Email" />
+          <span class="error"></span>
           <input
             type="text"
+            name="email"
+            id="email"
+            placeholder="Email"
+            required
+          />
+          <span class="error"></span>
+          <input
+            type="password"
             name="password"
             id="password"
             placeholder="Password"
+            required
           />
-          <input type="text" name="firstname" placeholder="Firstname" />
+          <span class="error"></span>
+          <input
+            type="password"
+            name="confirmPassword"
+            id="confirmPassword"
+            placeholder="Confirm password"
+            required
+          />
+          <span class="error"></span>
+          <input
+            type="text"
+            name="firstname"
+            id="firstname"
+            placeholder="Firstname"
+            required
+          />
+          <span class="error"></span>
           <input
             type="text"
             name="lastname"
             id="lastname"
             placeholder="Lastname"
+            required
           />
-          <input type="text" name="age" id="age" placeholder="Age" />
-
+          <span class="error"></span>
+          <input type="text" name="age" id="age" placeholder="Age" required />
+          <span class="error"></span>
           <label
-            ><input type="checkbox" name="privacy" id="privacy" /> Я согласен с
-            условиями использования
+            ><input type="checkbox" name="privacy" id="privacy" required /> Я
+            согласен с условиями использования
           </label>
+          <span class="error"></span>
           <div class="contBtns">
-            <input class="submitBtn" type="submit" name="submit" required />
-            <button class="cancelBtn">Cancel</button>
+            <input
+              class="submitBtn"
+              type="submit"
+              name="submit"
+              value="Register"
+            />
+            <button type="button" class="cancelBtn">Cancel</button>
           </div>
         </form>
       </div>
